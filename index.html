@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Kegiatan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Daftar Kegiatan</h1>
+
+    <div class="form">
+      <input type="text" id="taskInput" placeholder="Masukkan kegiatan..." />
+      <input type="date" id="dateInput" />
+      <button id="addBtn">Tambah</button>
+    </div>
+
+    <div class="filter-section">
+      <div class="filter-buttons">
+        <button data-filter="all" class="filter active">Semua</button>
+        <button data-filter="completed" class="filter">Selesai</button>
+        <button data-filter="pending" class="filter">Belum Selesai</button>
+      </div>
+      <button id="deleteAllBtn" class="danger">Hapus Semua</button>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
